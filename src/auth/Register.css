@@ -1,0 +1,75 @@
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.auth-container h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: #f1eeee;
+}
+
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  width: 350px;
+  gap: 1rem;
+  background: #f8f8fc;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.auth-container input {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #000000;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.auth-container input:focus {
+  border-color: #00000000;
+  box-shadow: 0 0 5px rgb(0, 0, 0);
+}
+
+.auth-container button {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+  background-color: #ff0000;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-container button:hover {
+  background-color: #ff0000;
+}
+
+.auth-container .switch-btn {
+  margin-top: 1rem;
+  background-color: transparent;
+  border: 1px solid #ff0000;
+  color: #ff0000;
+}
+
+.auth-container .switch-btn:hover {
+  background-color: rgba(0, 123, 255, 0.1);
+}
+
+.auth-container p {
+  margin-top: 1rem;
+  text-align: center;
+  font-weight: bold;
+  color: #fd0000; /* ошибки красным */
+}
+
+.auth-container .success {
+  color: #a72828; /* успех зелёный */
+}
